@@ -1,0 +1,11 @@
+.par {
+    background-color: aquamarine;
+    color: green;
+    font-weight: bold;
+}
+
+.impar {
+    background-color: burlywood;
+    color: red;
+    font-weight: bold;
+}

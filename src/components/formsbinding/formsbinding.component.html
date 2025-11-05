@@ -1,0 +1,21 @@
+<div>
+    <h1>Forms Binding Model</h1>
+    <h3>{{ mensaje }}</h3>
+
+    <!-- Un formulario siempre debe tener un id de angular con la igualdad a "ngForm" -->
+     <form #userForm="ngForm" (ngSubmit)="recibirDatos()">
+        <!-- Los controles deben tener una etiqueta "ngModel" apuntando al id angular -->
+         <!-- Para indicar model binding "[(ngModel)]="Mi modelo" -->
+        <label>Nombre: </label>
+        <input type="text" name="cajanombre" #cajanombre="ngModel" [(ngModel)]="user.nombre">
+        <br>
+        <label>Apellidos: </label>
+        <input type="text" name="cajaapellidos" #cajaapellidos="ngModel" [(ngModel)]="user.apellidos">       
+        <br>
+        <label>Edad: </label>
+        <input type="text" name="cajaedad" #cajaedad="ngModel" [(ngModel)]="user.edad">
+        <br>
+        <button>Enviar datos</button>
+     </form>
+     <h2 style="color:blue">Nombre: {{user.nombre}}, Apellidos: {{user.apellidos}}, Edad: {{user.edad}}</h2>
+</div>

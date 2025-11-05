@@ -1,0 +1,19 @@
+<div>
+    <h1 style="color:blue">@Directivas 2025</h1>
+    <ul>
+        @for (num of numeros; track num) {
+            @if (num % 2 == 0) {
+                <li class="par">{{num}}</li>
+            }@else {
+                <li class="impar">{{num}}</li>
+            }
+        }
+    </ul>
+    <ul>
+        @for (sport of sports; track sport; let i = $index) {
+            <li>Index: {{i}} - {{sport}}</li>
+        }@empty {
+            <li>Sin elementos</li>
+        }
+    </ul>
+</div>

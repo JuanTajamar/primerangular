@@ -1,0 +1,41 @@
+<div>
+    <h1>Tabla de multiplicar</h1>
+    <form #ngForm="ngForm">
+        <label>Introduzca un número: </label>
+        <input type="number" name="cajanumero" #cajanumero>
+        <button (click)="mostrarTabla()">Multiplicar</button>
+    </form>
+
+    @if (numeros.length > 0) {
+        <table>
+            <thead>
+                <tr>
+                    <th>OPERACIÓN</th>
+                    <th>RESULTADO</th>
+                </tr>
+            </thead>
+            <tbody>
+                @for (num of numeros; track num; let i = $index) {
+                    <tr>
+                        <td>{{ numero }} * {{i + 1}}</td>
+                        <td>{{ num }}</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    }
+    <table *ngIf="numeros.length > 0">
+        <thead>
+            <tr>
+                <th>OPERACIÓN</th>
+                <th>RESULTADO</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr *ngFor=" let num of numeros; let i = index">
+                <td>{{ numero }} * {{i + 1}}</td>
+                <td>{{ num }}</td>
+            </tr>
+        </tbody>
+    </table>
+</div>

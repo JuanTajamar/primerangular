@@ -1,0 +1,12 @@
+<div>
+    <h1>Form referencia</h1>
+    <form #sumarForm="ngForm" (ngSubmit)="sumarNumeros()">
+        <label>Número 1: </label>
+        <input type="number" name="cajanumero1" #cajanumero1>
+        <br>        
+        <label>Número 2: </label>
+        <input type="number" name="cajanumero2" #cajanumero2>
+        <button>Sumar</button>
+    </form>
+    <h2 style="color:fuchsia">La suma es: {{suma}}</h2>
+</div>
